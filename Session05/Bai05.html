@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .body {
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        line-height: 25px;
+      }
+      .h2 {
+        color: #1e90ff;
+      }
+      .border {
+        border: 2px solid #1e90ff;
+      }
+      .border-submit {
+        background-color: #00bfff;
+        color: white;
+      }
+    </style>
+  </head>
+  <body class="body">
+    <form>
+      <h2 class="h2">Ý Kiến Phản Hồi tới Nha Sỹ</h2>
+      <div>Họ và tên:</div>
+      <input class="border" type="text" />
+      <div>Email:</div>
+      <input class="border" type="email" />
+      <div>Phản hồi của bạn:</div>
+      <textarea
+        class="border"
+        name="feedback"
+        id="feedback"
+        cols="30"
+        rows="7"
+      ></textarea>
+      <br />
+      <div>
+        <input class="border-submit" type="submit" value="Gửi ý kiến" />
+      </div>
+    </form>
+  </body>
+</html>
